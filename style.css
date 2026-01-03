@@ -1,0 +1,521 @@
+body {
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header h3 {
+    margin: 0px;
+    color: azure;
+    margin-top: 100px;
+    padding: 11px;
+    font-size: 25px;
+}
+/*  */
+header {
+    background-image: linear-gradient(to right, darkmagenta, navy);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: azure;
+    word-spacing: 2px;
+    height: 500px;
+    flex-wrap: wrap;
+}
+/*  */
+header a {
+    color: azure;
+    padding: 10px;
+    font-size: 18px;
+    margin: auto;
+    display: inline-block;
+    text-decoration: none;
+
+
+}
+
+
+a:hover {
+    color: chocolate;
+}
+
+header section {
+    width: 0%;
+    position: fixed;
+    right: 0px;
+    top: 0px;
+    height: 100%;
+    transition: all 1s;
+    background-color: #333;
+}
+
+header section a {
+    display: block;
+    padding: 22px;
+    font-size: 14px;
+}
+
+header section a:hover {
+    background-color: yellowgreen;
+    color: black;
+}
+
+.menyu {
+    display: none;
+    background-color: #333;
+    padding: 10px;
+    border: none;
+    outline: none;
+    color: azure;
+}
+
+header h1 {
+    width: 100%;
+    text-align: center;
+    margin: auto;
+    font-size: 35px;
+
+    padding: 10px;
+}
+
+header h2 {
+    color: azure;
+    text-align: center;
+    margin: auto;
+    font-size: 30px;
+    width: 100%;
+    padding: 10px;
+
+}
+
+ .but {
+    background-color: #333;
+    padding: 8px;
+    margin: auto;
+    margin-top: 10px;
+    border: none;
+    outline: none;
+    border-radius: 3px;
+    width: 130px;
+    color: black;
+    transition: 1.s;
+    font-size: 16px;
+    color: azure;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: orange;
+    color: black;
+}
+
+button:active {
+    transform: scale(1.1);
+}
+
+img {
+    height: 400px;
+    margin: auto;
+}
+
+main {
+    margin: auto;
+    padding: 100px 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 400px;
+    word-spacing: 2px;
+
+
+
+
+}
+
+div {
+
+    margin: auto;
+}
+
+main p {
+
+    margin: auto;
+    padding: 10px;
+    font-size: 18px;
+
+
+
+}
+
+main h1 {
+
+    margin: auto;
+    padding: 10px;
+    /* font-size: ; */
+}
+
+ul {
+    margin: auto;
+    font-size: 18px;
+    padding: 10px;
+}
+
+.second {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+    flex-wrap: wrap;
+
+}
+
+.second h1 {
+    width: 100%;
+    margin: 0 200px;
+    padding: 10px;
+
+}
+
+.second div {
+    margin: 5px;
+    width: 310px;
+    background-color: whitesmoke;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+    padding: 10px;
+    letter-spacing: 0.5px;
+    height: 150px;
+    transition: 0.3s;
+    text-align: center;
+    
+    
+}
+
+
+.second div:hover {
+    transform: translateY(-10px)
+}
+
+.third {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.third div {
+    margin: 5px;
+    width: 310px;
+    background-color: whitesmoke;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+    padding: 10px;
+    height: 150px;
+    padding: 20px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.third h1 {
+    margin: 0 200px;
+    padding: 10px;
+    width: 100%;
+
+}
+
+.fourth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+    flex-wrap: wrap;
+
+
+}
+
+.fourth div {
+    margin: 5px;
+    padding: 10px;
+    background-color: whitesmoke;
+    height: 110px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+    letter-spacing: 0.5px;
+    width: 310px;
+
+
+
+
+}
+
+.fourth h1 {
+    width: 100%;
+    padding: 10px;
+    margin: 0 200px;
+}
+
+.fifth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.fifth div {
+    padding: 20px;
+    margin: 5px;
+    border-radius: 15px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 0 10px gray;
+    background-color: whitesmoke;
+
+}
+
+.fifth h1 {
+    width: 100%;
+    padding: 10px;
+    margin: 0 200px;
+}
+
+.fifth h2 {
+    color: darkorchid;
+    font-size: 30px;
+}
+
+.fifth button {
+    background-color: darkorchid;
+    color: azure;
+    border-radius: 3px;
+    transition: 1.s;
+    border: none;
+    outline: none;
+}
+
+.fifth button:hover {
+    background-color: greenyellow;
+    color: black;
+
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+    flex-direction: column;
+}
+
+input {
+    padding: 5px;
+    margin: auto;
+    border-radius: 3px;
+    margin-top: 20px;
+    width: 600px;
+    color: darkblue;
+}
+
+select {
+    padding: 5px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 3px;
+    width: 615px;
+
+}
+
+footer h1 {
+    width: 70%;
+    margin: 0 200px;
+    padding: 10px;
+}
+
+footer button {
+    padding: 5px;
+    margin: auto;
+    margin-top: 20px;
+    width: 300px;
+    border-radius: 3px;
+    color: azure;
+    position: relative;
+    border: none;
+    outline: none;
+    left: -160px;
+    background-color: darkorchid;
+}
+
+footer button:hover {
+    background-color: greenyellow;
+    color: black;
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.803);
+    height: 80px;
+    margin: auto;
+    margin-top: 100px;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+    color: azure;
+}
+
+@media screen and (max-width: 1025px) {
+
+    main {
+        padding: 100px 10px;
+        height: initial;
+    }
+
+    footer h1 {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 770px) {
+    img {
+        width: 250px;
+        height: initial;
+    }
+
+    .fifth div {
+        width: 300px;
+
+    }
+
+}
+
+@media screen and (max-width: 426px) {
+
+    input,
+    select {
+
+        width: 90%;
+
+    }
+
+    main {
+
+        display: block;
+
+    }
+
+    header h3 {
+        margin: 0px;
+    }
+
+    body h1 {
+        font-size: 25px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    body h2 {
+        font-size: 19px;
+    }
+
+    body h3 {
+        font-size: 15px;
+    }
+
+    body p {
+        font-size: 14px;
+    }
+
+    body ul {
+        font-size: 14px;
+    }
+
+    .fifth button {
+        padding: 5px;
+        width: 80px;
+    }
+
+    .second div {
+        height: 120px;
+        width: 220px;
+    }
+
+    .third div {
+        height: 120px;
+        width: 220px;
+    }
+
+    .fourth div {
+        height: 95px;
+        width: 220px;
+    }
+
+    .fifth div {
+        height: 220px;
+        width: 220px;
+    }
+
+    input {
+        width: 200px;
+    }
+
+    select {
+        width: 215px;
+    }
+
+    main div {}
+
+    header a {
+        font-size: 9.5px;
+    }
+    header nav{
+        display: none;
+    }
+    header .menyu{
+        display: block;
+    }
+    header .menyu:hover section{
+        width: 40%;
+    }
+    footer button{
+        margin-left: 250px;
+    }
+
+
+}
+
+
+
+img {
+    width: 99%;
+    margin-top: 10px;
+
+}
+
+header button {
+    padding: 4px;
+    font-size: 14px;
+    width: 90px;
+}
+
+footer h1 {
+    width: 80%;
+    margin: 0px;
+    text-align: center;
+
+
+}
+
+footer button {
+    text-align: center;
+    padding: 5px;
+    width: 200px;
+}
